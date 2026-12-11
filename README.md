@@ -32,4 +32,4 @@ En VS Code: abrir `memoria-digital.code-workspace` y elegir el intérprete
 
 ## Equipo
 
-_(agregar nombres)_
+Sofía Lizano Alfaro | Yassir Jimenéz Carballo 
