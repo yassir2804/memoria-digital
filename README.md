@@ -30,6 +30,10 @@ En VS Code: abrir `memoria-digital.code-workspace` y elegir el intérprete
 | `notebooks/memoria_digital.ipynb` | el recorrido completo |
 | `docs/guia.md` | modelo, métricas, reparto de tareas y limitaciones |
 
+## Cluster
+
+Ver [`docs/hpc.md`](docs/hpc.md): prueba local, job arrays de Slurm y escalado en hilos.
+
 ## Equipo
 
 Sofía Lizano Alfaro | Yassir Jimenéz Carballo 
