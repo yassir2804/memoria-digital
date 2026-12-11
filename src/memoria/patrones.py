@@ -64,3 +64,17 @@ def tapar(patrones: np.ndarray, fraccion: float = 0.5) -> np.ndarray:
     n = salida.shape[1]
     salida[:, n - round(fraccion * n) :] = 0
     return salida
+
+
+def mnist_dividido() -> dict[str, np.ndarray]:
+    """MNIST completo binarizado (-1/+1): entrenamiento (60 000) y prueba (10 000), con etiquetas.
+
+    Los modelos aprenden solo con "x_train"; "x_test" son dígitos que nunca vieron.
+    """
+    if not hay_mnist():
+        raise FileNotFoundError("Falta data/mnist.npz: corra scripts/descargar_mnist.py")
+    with np.load(RUTA_MNIST) as d:
+        return {
+            k: (np.where(d[k] > 127, 1, -1).astype(np.int8).reshape(len(d[k]), -1) if k[0] == "x" else d[k])
+            for k in ("x_train", "y_train", "x_test", "y_test")
+        }

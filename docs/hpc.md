@@ -57,4 +57,6 @@ Estos archivos no fijan partición, cuenta ni módulos porque no los conozco de 
 se pasan por variable. Revisa en el README del curso: nombre de la partición, si hace
 falta `--account`, y si hay módulos de Python. Los `#SBATCH` por defecto
 (`--time`, `--cpus-per-task`) se pueden cambiar al lanzar con `TIEMPO` y `CPUS`.
-GPU: no hay versión para GPU en este código.
+GPU: la parte de machine learning (JAX) sí corre en GPU: `GPU=1 bash hpc/preparar.sh` y
+`bash hpc/lanzar.sh ml-gpu` (pide `--gres=gpu:1`; el formato exacto depende de Kabré, se
+cambia con `GPUS=`). Ver `docs/ml.md`. La red clásica (Numba) sigue siendo solo CPU.

@@ -18,7 +18,9 @@ fi
 
 # Numba usa tantos hilos como CPUs pidió Slurm (y 1 si no hay Slurm).
 export NUMBA_NUM_THREADS="${SLURM_CPUS_PER_TASK:-${NUMBA_NUM_THREADS:-$(nproc)}}"
-export OMP_NUM_THREADS=1          # que NumPy no compita con los hilos de Numba
-export OPENBLAS_NUM_THREADS=1
-export MKL_NUM_THREADS=1
+# que NumPy no compita con los hilos de Numba (los trabajos de ML los suben antes de cargar esto)
+export OMP_NUM_THREADS="${OMP_NUM_THREADS:-1}"
+export OPENBLAS_NUM_THREADS="${OPENBLAS_NUM_THREADS:-1}"
+export MKL_NUM_THREADS="${MKL_NUM_THREADS:-1}"
+export XLA_PYTHON_CLIENT_PREALLOCATE=false   # JAX en GPU: no reservar toda la memoria de golpe
 export NUMBA_CACHE_DIR="${NUMBA_CACHE_DIR:-$RAIZ/.numba_cache}"

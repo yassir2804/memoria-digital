@@ -4,6 +4,11 @@
 #   bash hpc/lanzar.sh prueba      # barrido diminuto: confirma que Slurm y el entorno andan
 #   bash hpc/lanzar.sh completo    # barrido grande, un job array
 #   bash hpc/lanzar.sh escalado    # tiempo vs. número de hilos en un nodo
+#   bash hpc/lanzar.sh ml          # machine learning en CPU (autoencoder + Hopfield moderna)
+#   bash hpc/lanzar.sh ml-gpu      # lo mismo en GPU (pide --gres=gpu:1)
+#
+# Para ml y ml-gpu:  ML_ARGS="tiempos"  o  ML_ARGS="capacidad --cargas 10,1000,60000"  (ver scripts/ml.py)
+#   GPUS=gpu:1  cambia lo que se pide a --gres (por ejemplo, un tipo de GPU concreto)
 #
 # Variables (todas opcionales):
 #   PARTICION=...  CUENTA=...  CPUS=4  TIEMPO=01:00:00  MODULOS="..."
@@ -48,7 +53,15 @@ case "$modo" in
         enviar "${comun[@]}" hpc/escalado.sbatch
         exit 0
         ;;
-    *) echo "modo desconocido: $modo (prueba | completo | escalado)"; exit 1 ;;
+    ml)
+        enviar "${comun[@]}" --export=ALL hpc/ml.sbatch
+        exit 0
+        ;;
+    ml-gpu)
+        enviar "${comun[@]}" ${GPUS:+--gres="$GPUS"} --export=ALL hpc/ml_gpu.sbatch
+        exit 0
+        ;;
+    *) echo "modo desconocido: $modo (prueba | completo | escalado | ml | ml-gpu)"; exit 1 ;;
 esac
 
 # shellcheck disable=SC2086
