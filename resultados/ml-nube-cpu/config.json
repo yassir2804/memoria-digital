@@ -1,0 +1,15 @@
+{
+  "comando": "todo",
+  "rapido": false,
+  "salida": "results/ml",
+  "epocas": 30,
+  "capas": "784,512,256,32",
+  "cargas": "10,100,1000,10000,60000",
+  "ruidos": "0,0.1,0.2,0.3,0.4",
+  "semillas": "0-2",
+  "consultas": 500,
+  "cargas_consolidacion": "10,100,1000,10000",
+  "repeticiones": 30000,
+  "motor": "jax",
+  "dispositivo": "cpu:cpu"
+}

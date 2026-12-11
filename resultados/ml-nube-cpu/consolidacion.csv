@@ -1,0 +1,37 @@
+experimento,modelo,p,ruido,semilla,repeticiones,recuerdos_distintos_repetidos,exactitud
+consolidacion,hipocampo (Hopfield),10,0.2,0,30000,34,0.8835
+consolidacion,corteza (aprende de repeticiones),10,0.2,0,30000,34,0.8760382653061225
+consolidacion,autoencoder con datos reales,10,0.2,0,30000,34,0.8775663265306123
+consolidacion,hipocampo (Hopfield),100,0.2,0,30000,186,0.9088801020408164
+consolidacion,corteza (aprende de repeticiones),100,0.2,0,30000,186,0.9099795918367347
+consolidacion,autoencoder con datos reales,100,0.2,0,30000,186,0.9112755102040816
+consolidacion,hipocampo (Hopfield),1000,0.2,0,30000,1040,0.9300280612244898
+consolidacion,corteza (aprende de repeticiones),1000,0.2,0,30000,1040,0.9404362244897959
+consolidacion,autoencoder con datos reales,1000,0.2,0,30000,1040,0.9437831632653061
+consolidacion,hipocampo (Hopfield),10000,0.2,0,30000,7213,0.9419897959183674
+consolidacion,corteza (aprende de repeticiones),10000,0.2,0,30000,7213,0.9482729591836735
+consolidacion,autoencoder con datos reales,10000,0.2,0,30000,7213,0.9534107142857143
+consolidacion,hipocampo (Hopfield),10,0.2,1,30000,31,0.8741989795918368
+consolidacion,corteza (aprende de repeticiones),10,0.2,1,30000,31,0.868609693877551
+consolidacion,autoencoder con datos reales,10,0.2,1,30000,31,0.8681862244897959
+consolidacion,hipocampo (Hopfield),100,0.2,1,30000,181,0.9048571428571428
+consolidacion,corteza (aprende de repeticiones),100,0.2,1,30000,181,0.9072755102040816
+consolidacion,autoencoder con datos reales,100,0.2,1,30000,181,0.9078647959183673
+consolidacion,hipocampo (Hopfield),1000,0.2,1,30000,1031,0.9279693877551021
+consolidacion,corteza (aprende de repeticiones),1000,0.2,1,30000,1031,0.9379872448979591
+consolidacion,autoencoder con datos reales,1000,0.2,1,30000,1031,0.942859693877551
+consolidacion,hipocampo (Hopfield),10000,0.2,1,30000,7177,0.9398852040816327
+consolidacion,corteza (aprende de repeticiones),10000,0.2,1,30000,7177,0.9465586734693877
+consolidacion,autoencoder con datos reales,10000,0.2,1,30000,7177,0.9516760204081632
+consolidacion,hipocampo (Hopfield),10,0.2,2,30000,34,0.8636045918367347
+consolidacion,corteza (aprende de repeticiones),10,0.2,2,30000,34,0.8532729591836735
+consolidacion,autoencoder con datos reales,10,0.2,2,30000,34,0.8620510204081633
+consolidacion,hipocampo (Hopfield),100,0.2,2,30000,193,0.9073443877551021
+consolidacion,corteza (aprende de repeticiones),100,0.2,2,30000,193,0.9113239795918368
+consolidacion,autoencoder con datos reales,100,0.2,2,30000,193,0.911655612244898
+consolidacion,hipocampo (Hopfield),1000,0.2,2,30000,1030,0.9282704081632653
+consolidacion,corteza (aprende de repeticiones),1000,0.2,2,30000,1030,0.9387040816326531
+consolidacion,autoencoder con datos reales,1000,0.2,2,30000,1030,0.9418979591836735
+consolidacion,hipocampo (Hopfield),10000,0.2,2,30000,7227,0.9415357142857143
+consolidacion,corteza (aprende de repeticiones),10000,0.2,2,30000,7227,0.9472066326530613
+consolidacion,autoencoder con datos reales,10000,0.2,2,30000,7227,0.951765306122449
