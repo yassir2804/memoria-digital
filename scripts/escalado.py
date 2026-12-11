@@ -8,6 +8,7 @@ distinto (lo hace hpc/escalado.sbatch). Cada llamada agrega una fila al CSV.
 
 import argparse
 import os
+import platform
 import sys
 
 # antes de importar numba (memoria lo importa)
@@ -52,7 +53,7 @@ def main():
 
     fila = pl.DataFrame(
         {
-            "nodo": os.uname().nodename,
+            "nodo": platform.node(),
             "hilos": a.hilos,
             "n": a.n,
             "consultas": a.consultas,

@@ -6,6 +6,9 @@ Costa Rica HPC School 2026. [Propuesta original](docs/propuesta.pdf).
 **Pregunta:** ¿cómo afectan la cantidad de patrones almacenados y el nivel de
 ruido a la capacidad de una red de Hopfield para recuperar información?
 
+**¿Quieren aprender cómo funciona?** Empiecen por el [taller guiado](TALLER.md)
+y la [teoría](docs/teoria.md).
+
 ## Arranque
 
 ```bash

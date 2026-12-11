@@ -15,6 +15,7 @@ hay nada que sincronizar entre nodos.
 import argparse
 import itertools
 import os
+import platform
 import sys
 from pathlib import Path
 
@@ -64,7 +65,7 @@ def main():
     salida = Path(a.salida)
     salida.mkdir(parents=True, exist_ok=True)
     print(
-        f"nodo={os.uname().nodename} hilos_numba={os.environ.get('NUMBA_NUM_THREADS', 'auto')} "
+        f"nodo={platform.node()} hilos_numba={os.environ.get('NUMBA_NUM_THREADS', 'auto')} "
         f"tareas={len(elegidas)}/{len(tareas)}",
         flush=True,
     )
